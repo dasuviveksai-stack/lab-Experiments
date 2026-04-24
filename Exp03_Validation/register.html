@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Registration - JavaScript Validation</title>
+</head>
+<body>
+  <h2>User Registration</h2>
+
+  <form onsubmit="return validateRegister()" autocomplete="off">
+    Name:
+    <input type="text" id="regName"><br><br>
+
+    Email:
+    <input type="text" id="regEmail" autocomplete="off"><br><br>
+
+    Password:
+    <input type="password" id="regPassword"><br><br>
+
+    Confirm Password:
+    <input type="password" id="regConfirm"><br><br>
+
+    <input type="submit" value="Register">
+  </form>
+
+  <script src="script.js"></script>
+</body>
+</html>

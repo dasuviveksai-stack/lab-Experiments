@@ -1,0 +1,6 @@
+{
+  "java.project.referencedLibraries": [
+    "Exp05_JDBC_CRUD/lib/**/*.jar",
+    "Exp07_Servlet_Controller/src/main/webapp/WEB-INF/lib/**/*.jar"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "recommendations": [
+    "ritwickdey.LiveServer",
+    "redhat.vscode-xml",
+    "vscjava.vscode-java-pack",
+    "adashen.vscode-tomcat"
+  ]
+}

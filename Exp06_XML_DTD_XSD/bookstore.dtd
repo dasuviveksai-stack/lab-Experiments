@@ -1,0 +1,10 @@
+<!ELEMENT bookstore (book+)>
+<!ATTLIST bookstore xmlns:xsi CDATA #IMPLIED>
+<!ATTLIST bookstore xsi:noNamespaceSchemaLocation CDATA #IMPLIED>
+<!ELEMENT book (title, author, genre, price, publish_date)>
+<!ATTLIST book id ID #REQUIRED>
+<!ELEMENT title (#PCDATA)>
+<!ELEMENT author (#PCDATA)>
+<!ELEMENT genre (#PCDATA)>
+<!ELEMENT price (#PCDATA)>
+<!ELEMENT publish_date (#PCDATA)>
